@@ -567,6 +567,8 @@ MonoBehaviour:
     m_Bits: 72
   groundCheckRadius: 0.45
   groundCheckOffset: 0.15
+  maxProbe: 3
+  blendLead: 0.777
 --- !u!143 &342170483
 CharacterController:
   m_ObjectHideFlags: 0
@@ -1208,6 +1210,10 @@ PrefabInstance:
       propertyPath: m_Controller
       value: 
       objectReference: {fileID: 9100000, guid: 27918889cd7d65a41ade17185bf4e34d, type: 2}
+    - target: {fileID: 5866666021909216657, guid: 939f57bdc4acc674d9b0677febbba5b0, type: 3}
+      propertyPath: m_ApplyRootMotion
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5866666021909216657, guid: cd38809c37a07703f9213d0d94a01c3d, type: 3}
       propertyPath: m_Controller
       value: 
@@ -2160,7 +2166,7 @@ GameObject:
   - component: {fileID: 1705671390}
   - component: {fileID: 1705671389}
   - component: {fileID: 1705671388}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: PlayerPlaceholder
   m_TagString: Untagged
   m_Icon: {fileID: 0}
