@@ -565,8 +565,8 @@ MonoBehaviour:
   groundLayers:
     serializedVersion: 2
     m_Bits: 72
-  groundCheckRadius: 0.45
-  groundCheckOffset: 0.15
+  groundCheckRadius: 0.25
+  groundCheckOffset: 0.4
   maxProbe: 3
   blendLead: 0.777
 --- !u!143 &342170483
@@ -588,7 +588,7 @@ CharacterController:
   m_Enabled: 1
   serializedVersion: 3
   m_Height: 2
-  m_Radius: 0.5
+  m_Radius: 0.3
   m_SlopeLimit: 45
   m_StepOffset: 0.3
   m_SkinWidth: 0.08
